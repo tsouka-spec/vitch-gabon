@@ -1,1 +1,11 @@
-
+name: vitch
+description: Vitch Gabon
+publish_to: 'none'
+version: 1.0.0+1
+evironment:
+    sdk: '>3.0.0 <4.0.0'
+dependices:
+    flutter:
+      sdk: flutter
+flutter:
+   uses-material-design: true
